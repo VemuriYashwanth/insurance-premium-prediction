@@ -49,3 +49,9 @@ the cleaning and splits differ; the difference is not an improvement.
 - Ages 18-64 only; one random train/test split.
 - About 2% of smoker values were filled with "no", so some smokers are mislabeled. Nine of the ten biggest
   prediction errors in training came from these rows.
+
+## Data
+Course project dataset provided by CodingWise Academy (simulated data, so the findings are not real-world
+estimates). The notebook downloads it from a Google Drive link.
+If the download fails, place `insurance_premium.csv` in the notebook's working folder and read it with
+`pd.read_csv("insurance_premium.csv")`.
